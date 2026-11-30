@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwood Valley — Seven Days of the Burned Valley</title>
+<meta name="description" content="A top-down 2D survival game: seven days in a burned valley, a campfire, wolves with vision cones, crafting, weather and one Ash Alpha.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar"></header>
+  <main id="layout">
+    <div id="stage">
+      <canvas id="game-canvas" width="960" height="600"></canvas>
+      <div id="overlays"></div>
+      <div id="title-screen" class="hidden">
+        <div class="title-card">
+          <div class="title-kicker">MAKE.FUN &middot; SURVIVAL &middot; TOP-DOWN 2D</div>
+          <h1>EMBERWOOD<br>VALLEY</h1>
+          <p class="title-sub">Seven Days of the Burned Valley</p>
+          <p class="title-blurb">The valley burned. You are the only one left standing.
+            Gather wood. Light a fire. Eat, drink, stay warm — and when the
+            wolves come out of the dark, hold the firelight until dawn.
+            Seven days. One Ash Alpha. Live to see the rescue truck.</p>
+          <div class="title-facts">
+            <span>7 DAYS</span><span>26 RECIPES</span><span>27 EVENTS</span>
+            <span>8 WOLVES + ALPHA</span><span>6 WEATHERS</span><span>14 UPGRADES</span>
+          </div>
+          <button id="start-btn" class="big-btn">START — SURVIVE DAY 1</button>
+          <button id="title-help-btn" class="ghost-btn">How to survive [H]</button>
+          <p class="title-note">WASD move &middot; E gather &middot; SPACE swing axe &middot; F light fire &middot; Q craft &middot; J journal &middot; Z sleep &middot; Sound: procedural WebAudio, M to mute</p>
+          <p class="title-best" id="best-line"></p>
+        </div>
+      </div>
+    </div>
+    <aside id="sidebar"></aside>
+  </main>
+  <footer id="bottombar"></footer>
+</div>
+<script src="src/config.js"></script>
+<script src="src/util.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/entities.js"></script>
+<script src="src/player.js"></script>
+<script src="src/codex.js"></script>
+<script src="src/events.js"></script>
+<script src="src/save.js"></script>
+<script src="src/achievements.js"></script>
+<script src="src/systems.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/staging.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
